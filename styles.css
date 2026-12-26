@@ -689,6 +689,87 @@ body {
   transform: translateY(-2px);
 }
 
+/* Prominent Small Group Finder CTA (Hero, Sticky Nav & Reminder Card) */
+.nav-groups-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid rgba(34, 211, 238, 0.58);
+  background: rgba(8, 178, 212, 0.18);
+  color: #e2fbff;
+  font-family: var(--font-poster);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.nav-groups-pill:hover,
+.nav-groups-pill:focus-visible {
+  transform: translateY(-1px);
+  background: rgba(8, 178, 212, 0.3);
+  border-color: var(--cyan-bright);
+  box-shadow: 0 6px 18px rgba(8, 178, 212, 0.28);
+  color: #ffffff;
+}
+
+.btn-groups-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.86rem 1.65rem;
+  border-radius: 999px;
+  border: 1.5px solid rgba(117, 233, 255, 0.72);
+  background: linear-gradient(115deg, #0793b2 0%, #08b2d4 52%, #ff6510 100%);
+  color: #ffffff;
+  font-family: var(--font-poster);
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  text-decoration: none;
+  box-shadow: 0 12px 30px rgba(8, 178, 212, 0.36), 0 0 0 1px rgba(255, 255, 255, 0.16) inset;
+  transition: transform 0.22s var(--ease-out), box-shadow 0.22s var(--ease-out), filter 0.22s ease;
+}
+
+.btn-groups-cta:hover,
+.btn-groups-cta:focus-visible {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 16px 38px rgba(8, 178, 212, 0.45), 0 0 26px rgba(255, 94, 20, 0.34);
+  filter: brightness(1.06);
+}
+
+.essential-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.85rem;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 123, 41, 0.55);
+  background: rgba(255, 94, 20, 0.16);
+  color: #ffd3b3;
+  font-family: var(--font-poster);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+
+.essential-cta:hover,
+.essential-cta:focus-visible {
+  background: rgba(255, 94, 20, 0.3);
+  border-color: var(--ember-bright);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
 /* ==========================================================================
    SCHEDULE SECTION & CONTROLS
    ========================================================================== */
