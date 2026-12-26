@@ -1,9 +1,9 @@
-const CACHE_NAME = 'yi-delegates-v3';
+const CACHE_NAME = 'yi-delegates-v4';
 const CORE_ASSETS = [
   './',
   './index.html',
   './styles.css?v=6',
-  './delegates.js?v=3',
+  './delegates.js?v=4',
   './favicon.svg?v=2'
 ];
 
