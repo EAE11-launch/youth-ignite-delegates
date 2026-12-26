@@ -1,6 +1,21 @@
 {
   "rewrites": [
     { "source": "/camp", "destination": "/index.html" },
-    { "source": "/schedule", "destination": "/index.html" }
+    { "source": "/schedule", "destination": "/index.html" },
+    { "source": "/go", "destination": "/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/og-card.jpg",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=86400" }
+      ]
+    },
+    {
+      "source": "/preview.jpg",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=86400" }
+      ]
+    }
   ]
 }
